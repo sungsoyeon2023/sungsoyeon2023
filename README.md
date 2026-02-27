@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi, I'm Soyeon 👋
 
-<!--
-**sungsoyeon2023/sungsoyeon2023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sungkyul University, Department of Computer Engineering, Department 23
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🙋♀️ About me
+
+- 🎓 Major in Computer Science
+- 🔭 Currently studying HTML and reconstructing the core foundations
+- 🌱 Prepare for SQLD, Linux Master Level 2, Network Administrator Level 2
+- 🎯 Interested in roles as SQL developer, data engineer, and cloud engineer
+- 🇯🇵 Goal: Japan Exchange Student Program (4th grade)
+
+---
+
+## 📜 Certification
+
+- ADSP
+- information processing technician
+- Word processor
+- Driver's License (Class 1)
+
+---
+
+## 💡 Interests
+
+- 🧩 Troubleshooting logical and structured issues
+- 📚 Reading webtoons and novels
+- ⭐ Fans of NCT WISH Yuwushi
+
+---
+
+## 📫 Contact information
+
+- Email: soyeons050702@gmail.com
+
+ 
